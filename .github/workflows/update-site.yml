@@ -1,0 +1,34 @@
+name: Update site from zip
+on:
+  push:
+    paths:
+      - 'yanis-crowe-site-100.zip'
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract site zip to repository root
+        run: |
+          set -e
+          mkdir -p /tmp/site
+          unzip -o yanis-crowe-site-100.zip -d /tmp/site
+          src=/tmp/site
+          count=$(find /tmp/site -mindepth 1 -maxdepth 1 | wc -l)
+          if [ "$count" -eq 1 ] && [ ! -f /tmp/site/index.html ]; then
+            only=$(find /tmp/site -mindepth 1 -maxdepth 1)
+            if [ -d "$only" ] && [ -f "$only/index.html" ]; then src="$only"; fi
+          fi
+          test -f "$src/index.html"
+          cp -a google67ec02ef5421b4af.html /tmp/google-verification.html
+          cp -a "$src"/. .
+          if [ ! -f google67ec02ef5421b4af.html ]; then cp -a /tmp/google-verification.html google67ec02ef5421b4af.html; fi
+          rm -f yanis-crowe-site-100.zip
+          rm -f .github/workflows/update-site.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Update site to 100 books and SEO articles"
+          git push
