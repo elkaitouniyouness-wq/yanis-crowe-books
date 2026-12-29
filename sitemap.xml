@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- PLACEHOLDER DOMAIN: replace https://elkaitouniyouness-wq.github.io/yanis-crowe-books with the real site domain before deploying. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/</loc></url>
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/about.html</loc></url>
@@ -9,6 +8,7 @@
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/books/the-henna-letters-of-fes.html</loc></url>
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/books/the-star-collector-of-merzouga.html</loc></url>
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/books/the-library-on-the-mountain.html</loc></url>
+  <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/books/the-hundredth-lantern-of-marrakech.html</loc></url>
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/shelves/adult.html</loc></url>
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/shelves/young-adult.html</loc></url>
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/shelves/middle-grade.html</loc></url>
@@ -27,4 +27,6 @@
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/articles/salt-caravans-sijilmasa-taghaza.html</loc></url>
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/articles/dark-skies-erg-chebbi.html</loc></url>
   <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/articles/middle-grade-books-about-libraries.html</loc></url>
+  <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/articles/cozy-mysteries-set-in-morocco.html</loc></url>
+  <url><loc>https://elkaitouniyouness-wq.github.io/yanis-crowe-books/articles/middle-grade-books-set-in-morocco.html</loc></url>
 </urlset>

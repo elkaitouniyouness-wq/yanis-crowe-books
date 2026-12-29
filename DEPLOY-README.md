@@ -1,18 +1,17 @@
 # Yanis Crowe author site — deploy notes (local build, not published)
 
-Static site generated from `../catalog.json` (68 books) by `../build_site.py`.
-Nothing has been deployed and no accounts were created.
+Static site generated from `../catalog.json` (100 books) by `../build_site.py`.
+Live domain: https://elkaitouniyouness-wq.github.io/yanis-crowe-books/ (GitHub Pages, repo elkaitouniyouness-wq/yanis-crowe-books).
+Nothing in this local build has been deployed by the generator.
 
 ## Before deploying
-1. Replace every occurrence of `https://elkaitouniyouness-wq.github.io/yanis-crowe-books` with the real domain
-   (canonical links, Open Graph URLs, `sitemap.xml`, `robots.txt`).
-   Search-and-replace across this folder does it in one pass.
-2. Upload the *contents* of this folder to any static host
-   (GitHub Pages, Netlify, Cloudflare Pages, or a free blog host that accepts HTML).
-3. Submit `sitemap.xml` in Google Search Console to measure visits and clicks —
-   the statistics Lulu does not provide.
-4. Articles under `articles/` are marked as drafts for a final read before publication.
-5. Book links carry UTM parameters (`utm_source=yanis-crowe-site`) so outbound
+1. Upload the *contents* of this folder to the GitHub Pages repo root.
+   Keep `google67ec02ef5421b4af.html` at the root — it is the Search Console
+   ownership verification file and is included in this build.
+2. After deploy, resubmit `sitemap.xml` in Google Search Console and check
+   indexing of the new pages (Book 100 flagship, cozy-mystery and
+   middle-grade articles).
+3. Book links carry UTM parameters (`utm_source=yanis-crowe-site`) so outbound
    clicks can be told apart by page via `utm_content`.
 
 ## Anglophone targeting (USA, UK, Canada, Australia, New Zealand, Ireland)
