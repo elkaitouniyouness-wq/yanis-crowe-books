@@ -1,0 +1,4 @@
+# PLACEHOLDER DOMAIN: replace https://elkaitouniyouness-wq.github.io/yanis-crowe-books with the real site domain before deploying.
+User-agent: *
+Allow: /
+Sitemap: https://elkaitouniyouness-wq.github.io/yanis-crowe-books/sitemap.xml

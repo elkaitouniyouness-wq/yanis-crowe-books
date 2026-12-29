@@ -1,0 +1,24 @@
+
+:root{--ink:#241a12;--paper:#fdf8ef;--accent:#8a4b12;--accent2:#14532d;--card:#fff;--line:#e5d5bd}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.65}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:10}
+a{color:var(--accent)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.site-header{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,3rem);border-bottom:2px solid var(--line);background:#fff8ea}
+.brand{font-size:1.5rem;margin:0}.brand a{text-decoration:none;color:var(--ink);font-weight:bold}.brand span{font-size:.95rem;color:var(--accent)}
+nav ul{display:flex;flex-wrap:wrap;gap:1rem;list-style:none;margin:0;padding:0}
+main{max-width:72rem;margin:0 auto;padding:1.5rem clamp(1rem,5vw,3rem) 3rem}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15}h2{margin-top:2.2rem}.lede{font-size:1.2rem;max-width:46rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1rem}
+.card img,.flagship-cover{width:100%;height:auto;border-radius:.4rem}
+.meta,.keywords{font-size:.9rem;color:#5b4a36}.subtitle{font-style:italic}
+.button{display:inline-block;background:var(--accent);color:#fff;padding:.55rem 1rem;border-radius:.5rem;text-decoration:none;font-weight:bold}
+.button.secondary{background:var(--accent2)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem;align-items:center}
+.shelves{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;list-style:none}.shelves a{display:inline-block;border:1px solid var(--accent);border-radius:2rem;padding:.35rem .9rem;text-decoration:none;background:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0}.filters label{display:flex;flex-direction:column;font-weight:bold}
+input,select{font:inherit;padding:.45rem;border:1px solid #9a8468;border-radius:.4rem;background:#fff}
+footer{border-top:2px solid var(--line);padding:1.5rem clamp(1rem,5vw,3rem);background:#fff8ea;font-size:.95rem}
+.disclosure{font-style:italic}.hook{font-size:1.25rem;font-style:italic;color:var(--accent2)}
+article.prose{max-width:46rem}.draft-note{border-left:4px solid var(--accent);padding:.5rem 1rem;background:#fff}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
