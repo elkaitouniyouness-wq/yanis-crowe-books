@@ -1,6 +1,6 @@
 # Yanis Crowe author site — deploy notes (local build, not published)
 
-Static site generated from `../catalog.json` (249 books) by `../build_site.py`.
+Static site generated from `../catalog.json` (349 books) by `../build_site.py`.
 Live domain: https://elkaitouniyouness-wq.github.io/yanis-crowe-books/ (GitHub Pages, repo elkaitouniyouness-wq/yanis-crowe-books).
 Nothing in this local build has been deployed by the generator.
 
@@ -9,8 +9,8 @@ Nothing in this local build has been deployed by the generator.
    Keep `google67ec02ef5421b4af.html` at the root — it is the Search Console
    ownership verification file and is included in this build.
 2. After deploy, resubmit `sitemap.xml` in Google Search Console and check
-   indexing of the new pages (Morocco at the Table flagship, cuisine shelf,
-   Moroccan/American-city/world cuisine articles).
+   indexing of the new pages (picture-book shelf and flagships, bedtime/animal/values articles,
+   Morocco at the Table flagship, cuisine shelf, cuisine articles).
 3. Book links carry UTM parameters (`utm_source=yanis-crowe-site`) so outbound
    clicks can be told apart by page via `utm_content`.
 
@@ -35,4 +35,4 @@ Nothing in this local build has been deployed by the generator.
   do not create country subfolders with duplicated text. Bing Webmaster Tools can
   be added the same way for UK/CA/AU visibility.
 
-AI disclosure (footer of every page): Yanis Crowe's books are created with AI assistance under the author's direction and review; the stories, settings and characters are original works of fiction, and the cuisine histories are original works of food history with classic recipes.
+AI disclosure (footer of every page): Yanis Crowe's books are created with AI assistance under the author's direction and review; the stories, settings and characters are original works of fiction, the cuisine histories are original works of food history with classic recipes, and the children's picture books are original illustrated stories for ages 3–7.
